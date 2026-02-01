@@ -1,0 +1,170 @@
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    display:flex;
+    background-color: #E4EBF5;
+    
+}
+
+header{
+  width:100vw;
+  height:9vh;
+  font-size:2rem;
+  background:  linear-gradient(#e82d3d,#E4EBF5);
+  li
+  
+}
+
+.main1{
+    margin:1rem;
+    max-width:100%;
+    height:24rem;
+
+    /* background-color: #67558a; */
+    
+    
+    border: 3px solid #6d5dfc;
+    border-radius: 10px;
+
+    
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+}
+
+.input{
+    
+    width: 40vw;
+    height: 60vh;
+    margin-top: 8vh;
+    margin-right: 5vw;
+    margin-left: 1vw;
+    
+}
+
+
+
+
+.output{
+    width: 36vw;
+    height: 52vh;
+
+}
+
+.code_result{
+    width: 35vw;
+    height: 52vh;
+    border:2px solid black;
+}
+
+
+h1{
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 4px;
+    font-size: 2.5rem;
+    margin:2rem;
+    
+}
+
+.query{
+  color:#6d5dfc;
+}
+
+article{
+    margin-left:4.5rem;
+    /* text-align: justify; */
+    font-size:1.2rem;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+/* Run Button  */
+
+
+
+.run{
+    border: none;
+    width: 12rem;
+    height: 4rem;
+    margin-left: 2rem;
+    border-radius: 3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background: #1C1A1C;
+    cursor: pointer;
+    transition: all 450ms ease-in-out;
+    font-family: 'Tektur', sans-serif;
+  }
+  
+  .sparkle {
+    fill: #AAAAAA;
+    transition: all 800ms ease;
+  }
+  
+  .text {
+    font-weight: 600;
+    color: #AAAAAA;
+    font-size: medium;
+  }
+  
+  .run:hover {
+    background: linear-gradient(0deg,#A47CF3,#683FEA);
+    box-shadow: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.4),
+    inset 0px -4px 0px 0px rgba(0, 0, 0, 0.2),
+    0px 0px 0px 4px rgba(255, 255, 255, 0.2),
+    0px 0px 180px 0px #9917FF;
+    transform: translateY(-2px);
+  }
+  
+  .run:hover .text {
+    color: white;
+  }
+  
+  .run:hover .sparkle {
+    fill: white;
+    transform: scale(1.2);
+  } 
+
+
+.html-css-js .list1 {
+    list-style-type: none;
+    padding: 0;
+}
+
+.html-css-js .list1 li {
+    display: inline;
+    margin-right: 20px; /* Adjust the distance between list items */
+}
+
+.html-css-js .list1 li:last-child {
+    margin-right: 0; /* Remove margin from the last list item */
+}
+
+
+
+
+
+  /* Run Button End */
+
+
+ 
+
+
+
+    

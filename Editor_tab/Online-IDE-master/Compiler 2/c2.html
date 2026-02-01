@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live code editor</title>
+    <link rel="stylesheet" type="text/css" href="c2css.css">
+    <script src="https://kit.fontawesome.com/9618902e72.js" crossorigin="anonymous"></script> <!--Font Awesome To get Fonts-->
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <label>&nbsp;<i class="fa-brands fa-html5" id="html-logo"></i>HTML</label>
+            <textarea id="html-code" onkeyup="run()"></textarea>
+
+            <label>&nbsp;<i class="fa-brands fa-css3-alt"  id="css-logo"></i>CSS</label>
+            <textarea id="css-code" onkeyup="run()"></textarea>
+
+            <label>&nbsp;<i class="fa-brands fa-square-js" id="js-logo"></i>JavaScript</label>
+            <textarea id="js-code" onkeyup="run()"></textarea>
+        </div>
+
+
+        <div class="right">
+            <label ><i class="fa-solid fa-play" id="output-logo"></i>Output</label>
+            <iframe id="output"></iframe>
+        </div>
+    </div>
+
+
+    <script>
+        function run(){
+            let htmlcode=document.getElementById("html-code").value;
+            let csscode=document.getElementById("css-code").value;
+            let jscode=document.getElementById("js-code").value;
+            let output=document.getElementById("output");
+
+            output.contentDocument.body.innerHTML= htmlcode + "<style>"+csscode+"</style>";
+            output.contentWindow.eval(jscode);
+
+        }
+    </script>
+</body>
+</html>

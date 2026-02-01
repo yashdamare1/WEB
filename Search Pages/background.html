@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+ 
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" integrity="sha384-zCbKRCUGaJDkqS1kPbPd7TveP5iyJE0EjAuZQTgFLD2ylzuqKfdKlfG/eSrtxUkn" crossorigin="anonymous"> -->
+
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato&family=Tektur&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato&family=Tektur&display=swap" rel="stylesheet">
+<!-- End Font -->
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="codemirror/lib/codemirror.css">
+    <link rel="stylesheet" href="codemirror/addon/hint/show-hint.css">
+    <link rel="stylesheet" href="codemirror/addon/lint/lint.css">
+    <link rel="stylesheet" type="text/css" href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.7.1/themes/base/jquery-ui.css"/>
+    <link rel="stylesheet" href="codemirror/theme/dracula.css">
+    <link rel="stylesheet" href="codemirror/theme/twilight.css">
+    <title>🪐 Editor</title>
+  </head>
+  <body>
+
+  
+    
+
+   
+    <!-- main -->
+
+    <div class="main">
+      <header>Comment: 'Ctrl+/'&nbsp&nbsp&nbspExtra Keys: 'Ctrl+Spacebar'&nbsp&nbsp Auto Complete:'Ctrl+Spacebar'</header>
+      <div><h1>background</h1>
+          <article>The background shorthand CSS property sets all background style properties at once, such as color, image, origin and size, or repeat method. Component properties not set in the background shorthand property value declaration are set to their default values.</article>
+
+      
+      <h1>Constituent properties</h1>
+      <article>This property is a shorthand for the following CSS properties:
+  
+      <ul>
+        <a href="#background-attachment"><li>background-attachment</li></a>
+        <a href="#background-clip"><li>background-clip</li></a>
+        <a href="#background-color"><li>background-color</li></a>
+        <a href="#background-image"><li>background-image</li></a>
+        <a href="#background-origin"><li>background-origin</li></a>
+        <a href="#background-position"><li>background-position</li></a>
+        <a href="#background-repeat"><li>background-repeat</li></a>
+        <a href="#background-size"><li>background-size</li></a>
+      </ul>
+    </article>
+  </div>
+  <br>  
+    
+  
+
+
+    <a name="background-attachment"><h1>Try it : <span class="query">background-attachment</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result" class="code_result"></iframe>            
+        </div>  
+    </div>
+
+
+    <!-- Editor 2 -->
+    <a name="background-clip"><h1>Try it : <span class="query">background-clip</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run1" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor1"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result1" class="code_result"></iframe>            
+        </div>  
+    </div>
+    
+
+
+    <!--Editor 2  End-->
+  
+
+    <!-- Editor 3 Start -->
+    <a name="background-color"></a><h1>Try it : <span class="query">background-color</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run2" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor2"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result2" class="code_result"></iframe>            
+        </div>  
+    </div>
+    <!-- Editor 3 END -->
+
+
+    <!-- Editor 4 start -->
+    <a name="background-image"><h1>Try it : <span class="query">background-image</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run4" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor4"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result4" class="code_result"></iframe>            
+        </div>  
+    </div>
+    <!-- Editor 4 End -->
+
+
+    <!-- Editor 5 Start -->
+    <a name="background-origin"><h1>Try it : <span class="query">background-orign</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run5" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor5"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result5" class="code_result"></iframe>            
+        </div>  
+    </div>
+    <!-- Editor 5 End -->
+
+    <!-- Editor 6 Start -->
+    <a name="background-position"><h1>Try it : <span class="query">background-positon</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run6" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor6"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result6" class="code_result"></iframe>            
+        </div>  
+    </div>
+    <!-- Editor 6 End -->
+
+
+
+    <!-- Editor 7 Start -->
+    <a name="background-repeat"><h1>Try it : <span class="query">background-repeat</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run7" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor7"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result7" class="code_result"></iframe>            
+        </div>  
+    </div>
+    <!-- Editor 7 End -->
+     
+
+    <!-- Editor 8 Start -->
+    <a name="background-size"><h1>Try it : <span class="query">background-size</span></h1></a>
+    <div class="main">
+      <div class="run-button"> 
+        <button id="run8" class="run"><svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+          <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+      </svg>
+  
+      <span class="text">RUN</span></button>          
+      </div>
+    </div>
+
+
+    <div class="main1">
+      <div class="input">         
+          <div>
+            <textarea id="editor8"></textarea>                          
+          </div>     
+      </div>            
+         
+            
+
+        <div class="output">
+          <iframe id="code_result8" class="code_result"></iframe>            
+        </div>  
+    </div>
+    <!-- Editor 8 End -->
+    <!-- main -->
+
+
+
+
+
+    <script src="codemirror/lib/codemirror.js"></script>   
+    <script src="codemirror/addon/edit/closetag.js"></script> 
+    <script src="codemirror/addon/edit/closebrackets.js"></script> 
+    <script src="codemirror/addon/edit/matchbrackets.js"></script> 
+    <script src="codemirror/addon/edit/matchtags.js"></script> 
+    <script src="codemirror/addon/hint/show-hint.js"></script>
+    <script src="codemirror/addon/hint/xml-hint.js"></script>
+    <script src="codemirror/addon/hint/html-hint.js"></script>
+    <script src="codemirror/addon/hint/javascript-hint.js"></script>
+    <script src="codemirror/addon/hint/css-hint.js"></script>
+    <script src="codemirror/addon/fold/xml-fold.js"></script>
+    <script src="codemirror/mode/xml/xml.js"></script> 
+    <script src="codemirror/mode/javascript/javascript.js"></script> 
+    <script src="codemirror/mode/css/css.js"></script> 
+    <script src="codemirror/mode/htmlmixed/htmlmixed.js"></script>
+    <script src="codemirror/addon/comment/comment.js"></script> 
+        <script>
+            let editor = CodeMirror.fromTextArea(document.getElementById('editor'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc = document.getElementById('code_result').contentWindow.document;
+              document.getElementById('run').onclick = function(){
+                let code = editor.getValue();
+                doc.open();
+                doc.write(code);
+                doc.close();
+              }
+
+            });
+
+          
+            var defaultContent ="<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t<style> \n\tbody{\n\t\tmargin: 0;\n\t\tcolor:white;\n\t\tpadding: 0;\n\t\tbackground-image: url('https://www.calliaweb.co.uk/wp-content/uploads/2015/10/600x200.jpg'); /* Replace with your actual background image path */\n\t\tbackground-size: cover;\n\t\tbackground-repeat:no-repeat;\n\t\tbackground-position: center center;\n\t\tbackground-attachment: fixed;\n\t\tbackground-attachment: scroll;\n\t\tbackground-attachment: local;\n\t}\n\t</style>\n</head>\n<main><!--main is use insted of <body></ody> due to Script Overriding-->\n\t<div class=\"container\">\n\t\t<h1>Your Content Goes Here</h1>\n\t\t<p>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br><br>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br><br>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br><br>A nebula is a giant cloud of dust and gas in space. Some nebulae (more than one nebula) come from the gas and dust thrown out by the explosion of a dying star, such as a supernova. Other nebulae are regions where new stars are beginning to form. For this reason, some nebulae are called star nurseries.<br></p>\n\t</div>\n</main>\n</html>";
+
+
+
+            editor.setValue(defaultContent);
+
+
+
+
+            
+            
+            
+            
+
+
+
+
+            
+
+
+
+            // Editor  2
+
+            let editor1 = CodeMirror.fromTextArea(document.getElementById('editor1'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc1 = document.getElementById('code_result1').contentWindow.document;
+              document.getElementById('run1').onclick = function(){
+                let code1 = editor1.getValue();
+                doc1.open();
+                doc1.write(code1);
+                doc1.close();
+              }
+
+            });
+
+            var defaultContent1 ="<!DOCTYPE html>\n<html>\n<head>\n\t<style>\n\t\tmain {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\t\t#example1, #example2, #example3 {\n\t\t\tborder: 10px dotted black;\n\t\t\tpadding: 15px;\n\t\t\tbackground: lightblue;\n\t\t}\n\t\t#example1 {\n\t\t\tbackground-clip: border-box; /* Default */\n\t\t}\n\t\t#example2 {\n\t\t\tbackground-clip: padding-box;\n\t\t}\n\t\t#example3 {\n\t\t\tbackground-clip: content-box;\n\t\t}\n\t</style>\n</head>\n<main>\n\t<h1>The background-clip Property</h1>\n\t<p>The background-clip property defines how far the background should extend within an element.</p>\n\t<p>background-clip: border-box (this is default):</p>\n\t<div id=\"example1\">\n\t\t<p>The background extends behind the border.</p>\n\t</div>\n\t<p>background-clip: padding-box:</p>\n\t<div id=\"example2\">\n\t\t<p>The background extends to the inside edge of the border.</p>\n\t</div>\n\t<p>background-clip: content-box:</p>\n\t<div id=\"example3\">\n\t\t<p>The background extends to the edge of the content box.</p>\n\t</div>\n</main>\n</html>";
+
+
+
+
+            editor1.setValue(defaultContent1);
+            //End Editor 2
+
+
+            // Editor 2 Start
+
+            let editor2 = CodeMirror.fromTextArea(document.getElementById('editor2'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc2 = document.getElementById('code_result2').contentWindow.document;
+              document.getElementById('run2').onclick = function(){
+                let code2 = editor2.getValue();
+                doc2.open();
+                doc2.write(code2);
+                doc2.close();
+              }
+
+            });
+
+            var defaultContent2 ="<!DOCTYPE html>\n<html>\n<head>\n\t<style>\n\t\tmain {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t\tbackground-color: #fefbd8;\n\t\t}\n\t\th1 {\n\t\t\tbackground-color: #80ced6;\n\t\t}\n\t\tdiv {\n\t\t\tbackground-color: #d5f4e6;\n\t\t}\n\t\tspan {\n\t\t\tbackground-color: #f18973;\n\t\t}\n\t</style>\n</head>\n<main>\n\t<h1>Background Color</h1>\n\t<div>Set a background color for a div element.</div>\n\t<p>Set a <span>background color</span> for only a part of a text.</p>\n</main>\n</html>";
+
+
+
+
+            editor2.setValue(defaultContent2);
+
+            // Editor 2 End
+
+
+            // Editor 4 start
+            let editor4 = CodeMirror.fromTextArea(document.getElementById('editor4'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc4 = document.getElementById('code_result4').contentWindow.document;
+              document.getElementById('run4').onclick = function(){
+                let code4 = editor4.getValue();
+                doc4.open();
+                doc4.write(code4);
+                doc4.close();
+              }
+
+            });
+
+            var defaultContent4 ="<!DOCTYPE html>\n<html>\n<head>\n\t<style>\n\t\tmain {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\t\t.c1 {\n\t\t\tbackground-image: url(\"paper.gif\");\n\t\t\tbackground-color: #cccccc;\n\t\t}\n\t\t.c2 {\n\t\t\tbackground-image: url(\"img_tree.gif\"), url(\"paper.gif\");\n\t\t\tbackground-color: #cccccc;\n\t\t}\n\t</style>\n</head>\n<main>\n\t<div class=\"c1\">\n\t\t<h1>The background-image Property</h1>\n\t\t<p>Hello World!</p>\n\t</div>\n\t<div class=\"c2\">\n\t\t<h1>The background-image Property</h1>\n\t\t<p>Hello World!</p>\n\t</div>\n</main>\n</html>";
+
+
+
+
+            editor4.setValue(defaultContent4);
+            // Editor 4 End
+
+
+            // Editor 5 Start
+            let editor5 = CodeMirror.fromTextArea(document.getElementById('editor5'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc5 = document.getElementById('code_result5').contentWindow.document;
+              document.getElementById('run5').onclick = function(){
+                let code5 = editor5.getValue();
+                doc5.open();
+                doc5.write(code5);
+                doc5.close();
+              }
+
+            });
+
+            var defaultContent5 ="<!DOCTYPE html>\n<html>\n<head>\n\t<style>\n\t\tmain {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\t\t#example1, #example2, #example3 {\n\t\t\tborder: 10px dashed black;\n\t\t\tpadding: 25px;\n\t\t\tbackground: url(https://www.w3schools.com/cssref/img_tree.gif), url(https://www.w3schools.com/cssref/paper.gif);\n\t\t\tbackground-repeat: no-repeat;\n\t\t}\n\t\t#example1 {\n\t\t\tbackground-origin: content-box, padding-box;\n\t\t}\n\t\t#example2 {\n\t\t\tbackground-origin: content-box, border-box;\n\t\t}\n\t\t#example3 {\n\t\t\tbackground-origin: content-box, content-box;\n\t\t}\n\t</style>\n</head>\n<main>\n\t<h2>background-origin: content-box, padding-box:</h2>\n\t<div id=\"example1\">\n\t\t<h2>Hello World</h2>\n\t\t<p>The \"paper.gif\" background image starts from the upper left corner of the padding edge.</p>\n\t\t<p>The \"img_tree.gif\" background image starts from the upper left corner of the content.</p>\n\t</div>\n\t<h2>background-origin: content-box, border-box:</h2>\n\t<div id=\"example2\">\n\t\t<h2>Hello World</h2>\n\t\t<p>The \"paper.gif\" background image starts from the upper left corner of the border.</p>\n\t\t<p>The \"img_tree.gif\" background image starts from the upper left corner of the content.</p>\n\t</div>\n\t<h2>background-origin: content-box, content-box:</h2>\n\t<div id=\"example3\">\n\t\t<h2>Hello World</h2>\n\t\t<p>Both background images start from the upper left corner of the content.</p>\n\t</div>\n</main>\n</html>";
+
+
+
+
+            editor5.setValue(defaultContent5);
+
+            // Editor 5 end
+
+
+            // Editor 6 Start
+            let editor6 = CodeMirror.fromTextArea(document.getElementById('editor6'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc6 = document.getElementById('code_result6').contentWindow.document;
+              document.getElementById('run6').onclick = function(){
+                let code6 = editor6.getValue();
+                doc6.open();
+                doc6.write(code6);
+                doc6.close();
+              }
+
+            });
+
+            var defaultContent6 ="<!DOCTYPE html>\n<html>\n<head>\n\t<style>\n\t\tmain {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t\theight:500px;\n\t\t\tbackground-image: url(https://www.w3schools.com/cssref/img_tree.gif);\n\t\t\tbackground-repeat: no-repeat;\n\t\t\tbackground-attachment: fixed;\n\t\t\tbackground-position: center;\n\t\t\tbackground-position: top;\n\t\t\tbackground-position: left;\n\t\t\tbackground-position: 25% 75%;\n\t\t\tbackground-position: bottom 50px right 100px;\n\t\t\tbackground-position: right 35% bottom 45px;\n\t\t}\n\t</style>\n</head>\n<main>\n\t<h1>The background-position Property</h1>\n\t<p>Here, the background image will be positioned in the center of the element (in this case, the body element).</p>\n</main>\n</html>";
+
+
+
+
+            editor6.setValue(defaultContent6);
+
+            // Editor 6 end
+
+
+            // Editor 7 Start
+                let editor7 = CodeMirror.fromTextArea(document.getElementById('editor7'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc7 = document.getElementById('code_result7').contentWindow.document;
+              document.getElementById('run7').onclick = function(){
+                let code7 = editor7.getValue();
+                doc7.open();
+                doc7.write(code7);
+                doc7.close();
+              }
+
+            });
+
+            var defaultContent7 ="<!DOCTYPE html>\n<html>\n<head>\n\t<style>\n\t\tbody {\n\t\t\tbackground-image: url(\"https://interactive-examples.mdn.mozilla.net/media/examples/moon.jpg\");\n\t\t\tbackground-repeat: repeat;\n\t\t\tbackground-repeat: repeat-x;\n\t\t\tbackground-repeat: repeat-y;\n\t\t\tbackground-repeat: space;\n\t\t\tbackground-repeat: round;\n\t\t\tbackground-repeat: no-repeat;\n\t\t}\n\t</style>\n</head>\n<main>\n\t<h1>The background-repeat Property</h1>\n\t<p>Here, the background image is repeated both vertically and horizontally. This is default.</p>\n</main>\n</html>";
+
+
+
+
+            editor7.setValue(defaultContent7);
+
+            // Editor 7 end
+
+                        // Editor 8 Start
+                        let editor8 = CodeMirror.fromTextArea(document.getElementById('editor8'),{
+                mode:"htmlmixed",
+                theme:"dracula",              
+                indentWithTabs:true,
+                lineNumbers:true,
+                spellcheck:true,
+                autocorrect:true, 
+                autoCloseTags: true,
+                autoCloseBrackets:true,        
+                matchTags: {bothTags: true},
+                autocomplete:true,
+                extraKeys: {"Ctrl-Space": "autocomplete","Cmd-/": "toggleComment","Ctrl-/": "toggleComment"},   
+                value: document.documentElement.innerHTML,
+                hint:CodeMirror.hint.xml,   
+                tags: {
+                style: [["type", /^text\/(x-)?scss$/, "text/x-scss"],
+                        [null, null, "css"]],
+                custom: [[null, null, "customMode"]]
+              }    
+            })
+     
+            document.addEventListener("DOMContentLoaded",function(){
+             let doc8 = document.getElementById('code_result8').contentWindow.document;
+              document.getElementById('run8').onclick = function(){
+                let code8 = editor8.getValue();
+                doc8.open();
+                doc8.write(code8);
+                doc8.close();
+              }
+
+            });
+
+            var defaultContent8 ="<!DOCTYPE html>\n<html>\n<head>\n<style>\n#example1{\n\nborder: 2px solid black;\n\npadding: 25px;\n\nbackground: url(https://interactive-examples.mdn.mozilla.net/media/examples/hand.jpg);\n \nbackground-repeat: no-repeat;\nbackground-size: auto;\nbackground-size: contain;\nbackground-size: 50%;\nbackground-size: 200px 100px;\n}\n</style>\n</head>\n<main>\n\n<div id=\"example1\">\n  <h2>Hello World</h2>\n  <p>The background image is displayed in its original size.\nThe background image is displayed in its original size.</p>\n</div>\n\n</main>\n</html>";
+
+
+
+
+            editor8.setValue(defaultContent8);
+
+            // Editor 8 end
+           </script> 
+ 
+
+    
+   
+  </body>
+</html>
